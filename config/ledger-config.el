@@ -1,3 +1,4 @@
+;; -*- lexical-binding: t; -*-
 ;; Ledger Mode
 ;; https://github.com/ledger/ledger-mode
 (straight-use-package 'ledger-mode)

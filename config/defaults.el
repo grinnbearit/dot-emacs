@@ -1,3 +1,4 @@
+;; -*- lexical-binding: t; -*-
 ;; Cmd -> Meta
 ;; https://stackoverflow.com/questions/7743402/how-can-i-change-meta-key-from-alt-to-cmd-on-mac-in-emacs-24
 (setq mac-option-modifier 'super)
@@ -50,11 +51,6 @@
  '(tab-width 4)
  '(indent-tabs-mode nil))
 
-;; next, previous buffer
-;; http://www.rabbitonweb.com/2016/04/11/my-emacs-for-scala-development-part-2/
-(global-set-key (kbd "M-]") 'next-buffer)
-(global-set-key (kbd "M-[") 'previous-buffer)
-
 ;; https://github.com/purcell/exec-path-from-shell
 (straight-use-package 'exec-path-from-shell)
 (exec-path-from-shell-initialize)
@@ -70,3 +66,6 @@
 
 ;; https://www.emacswiki.org/emacs/ShowParenMode
 (show-paren-mode 1)
+
+;; Warning (straight): package.el was loaded when straight.el was already loaded.
+(setq package-enable-at-startup nil)

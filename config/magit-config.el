@@ -1,3 +1,4 @@
+;; -*- lexical-binding: t; -*-
 ;; Magit
 ;; https://magit.vc/manual/magit/Installing-from-Melpa.html#Installing-from-Melpa
 (straight-use-package 'magit)
